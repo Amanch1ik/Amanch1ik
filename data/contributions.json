@@ -1,8 +1,8 @@
 {
  "username": "Amanch1ik",
- "total": 7004,
- "current_streak": 0,
- "longest_streak": 144,
+ "total": 7015,
+ "current_streak": 146,
+ "longest_streak": 146,
  "best_day": {
   "date": "2026-01-30",
   "count": 108
@@ -1950,10 +1950,14 @@
    },
    {
     "date": "2026-12-02",
-    "level": 0,
-    "count": 0
+    "level": 1,
+    "count": 10
    },
-   null,
+   {
+    "date": "2026-12-03",
+    "level": 1,
+    "count": 1
+   },
    null,
    null
   ]
