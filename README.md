@@ -23,7 +23,7 @@
 PrimeTech Group · Frontend development and QA for a cryptocurrency exchange and exchange service.<br>
 Approximately 6 months of QA experience, including functional and regression testing before releases.</p>
 
-<p><a href="./RESUME.md">Read my resume</a> · <a href="https://amanch1ik.github.io/Portfolio_Amanchik/resources/resume.pdf">Download CV (PDF)</a></p>
+<p><a href="./RESUME.md">Read my resume</a> · <a href="https://amanch1ik.github.io/resources/resume.pdf">Download CV (PDF)</a></p>
 
 <br>
 
