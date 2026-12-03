@@ -1,7 +1,7 @@
 # Аманбол Айтбеков
 **Fullstack-разработчик / QA-инженер** · Бишкек
 
-[GitHub](https://github.com/Amanch1ik) · [Портфолио](https://amanch1ik.github.io/Portfolio_Amanchik/) · [PDF-резюме](https://amanch1ik.github.io/Portfolio_Amanchik/resources/resume.pdf)
+[GitHub](https://github.com/Amanch1ik) · [Портфолио](https://amanch1ik.github.io/) · [PDF-резюме](https://amanch1ik.github.io/resources/resume.pdf)
 Email: amanchikaitbekov@gmail.com · Телефон: +996 551 697 296
 
 ## О себе

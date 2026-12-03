@@ -144,7 +144,7 @@ Approximately 6 months of QA experience, including functional and regression tes
 
 <h3><code>amanbol@github ~ $ ./connect.sh</code></h3>
 
-<a href="https://amanch1ik.github.io/Portfolio_Amanchik/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&amp;logo=firefox&amp;logoColor=3fb950" alt="Portfolio" /></a>
+<a href="https://amanch1ik.github.io/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&amp;logo=firefox&amp;logoColor=3fb950" alt="Portfolio" /></a>
 <a href="https://www.instagram.com/higscode/"><img src="https://img.shields.io/badge/HigsCode-0d1117?style=for-the-badge&amp;logo=instagram&amp;logoColor=58a6ff" alt="HigsCode" /></a>
 <a href="https://leetcode.com/u/Amanch1ik/"><img src="https://img.shields.io/badge/LeetCode-0d1117?style=for-the-badge&amp;logo=leetcode&amp;logoColor=d29922" alt="LeetCode" /></a>
 <a href="mailto:amanchikaitbekov@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&amp;logo=gmail&amp;logoColor=f85149" alt="Email" /></a>
